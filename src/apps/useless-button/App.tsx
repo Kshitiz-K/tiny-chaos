@@ -26,12 +26,21 @@ const RANDOM_QUIPS = [
   'That click echoed through the void and bounced back.',
   'Technically, this is cardio for your finger.',
   'Warning: Excessive clicking may cause mild amusement.',
+  'The button has filed a tiny complaint with management.',
+  'Congratulations, you are now the button’s favorite person.',
+  'A committee of rubber ducks reviewed that click: inconclusive.',
+  'Somewhere, a spreadsheet just became slightly less exciting.',
+  'That was brave. Pointless, but brave.',
+  'The button moved because it pays rent in chaos.',
+  'Your curiosity is doing all the heavy lifting here.',
+  'Breaking news: local button refuses to develop a purpose.',
+  'You clicked so confidently. The button respects the commitment.',
 ];
 
 export default function UselessButton() {
   const [clicks, setClicks] = useState(0);
   const [message, setMessage] = useState(ESCALATION_MESSAGES[0].text);
-  const [dodgeOffset, setDodgeOffset] = useState({ x: 0, y: 0 });
+  const [buttonPosition, setButtonPosition] = useState({ x: 50, y: 50 });
   const [themeIndex, setThemeIndex] = useState(0);
 
   const backgrounds = [
@@ -54,15 +63,11 @@ export default function UselessButton() {
       playBubblePop(0.85 + (next % 5) * 0.12);
     }
 
-    // Playful tiny dodge at milestone intervals
-    if (next > 6 && next % 5 === 0) {
-      setDodgeOffset({
-        x: Math.round((Math.random() - 0.5) * 90),
-        y: Math.round((Math.random() - 0.5) * 50),
-      });
-    } else {
-      setDodgeOffset({ x: 0, y: 0 });
-    }
+    // The button relocates after every click, while staying inside the play area.
+    setButtonPosition({
+      x: Math.round(16 + Math.random() * 68),
+      y: Math.round(18 + Math.random() * 64),
+    });
 
     const milestone = [...ESCALATION_MESSAGES].reverse().find((m) => next >= m.min);
     if (milestone && next === milestone.min) {
@@ -93,25 +98,27 @@ export default function UselessButton() {
         Useless Clicks: {clicks}
       </div>
 
-      <div className="flex flex-col items-center justify-center gap-8">
-        <motion.div
-          animate={{ x: dodgeOffset.x, y: dodgeOffset.y }}
-          transition={{ type: 'spring', stiffness: 360, damping: 18 }}
-          className="relative flex flex-col items-center"
-        >
-          {/* Metallic base */}
-          <div className="h-44 w-56 rounded-[50%] bg-gradient-to-b from-slate-600 to-slate-900 p-3 shadow-[0_18px_35px_rgba(0,0,0,0.65)] ring-4 ring-slate-700">
-            <motion.button
-              type="button"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.94, y: 8 }}
-              onClick={handlePress}
-              className="flex h-full w-full cursor-pointer items-center justify-center rounded-[50%] bg-gradient-to-b from-rose-400 via-red-500 to-red-700 font-display text-2xl font-bold tracking-wider text-white shadow-[0_10px_0_#7f1d1d,inset_0_8px_14px_rgba(255,255,255,0.4)] transition focus:outline-none"
-            >
-              {buttonText}
-            </motion.button>
-          </div>
-        </motion.div>
+      <div className="flex w-full max-w-2xl flex-col items-center justify-center gap-8">
+        <div className="relative h-72 w-full max-w-xl">
+          <motion.div
+            animate={{ left: `${buttonPosition.x}%`, top: `${buttonPosition.y}%` }}
+            transition={{ type: 'spring', stiffness: 280, damping: 22 }}
+            className="absolute z-10 flex w-56 -translate-x-1/2 -translate-y-1/2 flex-col items-center"
+          >
+            {/* Metallic base */}
+            <div className="h-44 w-56 rounded-[50%] bg-gradient-to-b from-slate-600 to-slate-900 p-3 shadow-[0_18px_35px_rgba(0,0,0,0.65)] ring-4 ring-slate-700">
+              <motion.button
+                type="button"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.94, y: 8 }}
+                onClick={handlePress}
+                className="flex h-full w-full cursor-pointer items-center justify-center rounded-[50%] bg-gradient-to-b from-rose-400 via-red-500 to-red-700 font-display text-2xl font-bold tracking-wider text-white shadow-[0_10px_0_#7f1d1d,inset_0_8px_14px_rgba(255,255,255,0.4)] transition focus:outline-none"
+              >
+                {buttonText}
+              </motion.button>
+            </div>
+          </motion.div>
+        </div>
 
         <motion.div
           key={message + clicks}
