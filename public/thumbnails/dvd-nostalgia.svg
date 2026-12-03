@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#090d16" />
+  <!-- Retro CRT monitor bezel -->
+  <rect x="34" y="28" width="332" height="244" rx="26" fill="#111827" stroke="#334155" stroke-width="6" />
+  <!-- Bounce path -->
+  <path d="M72 220L190 74L322 186" stroke="#38bdf8" stroke-width="4" stroke-dasharray="10 8" stroke-opacity="0.5" />
+  <!-- Corner starburst -->
+  <path d="M322 186L338 172M322 186L344 192M322 186L328 208M322 186L304 202" stroke="#fde047" stroke-width="4" stroke-linecap="round" />
+  <!-- Classic DVD-style badge -->
+  <g transform="translate(212 146)">
+    <rect x="-64" y="-34" width="128" height="68" rx="18" fill="#ec4899" />
+    <text x="0" y="2" text-anchor="middle" fill="#fff" font-family="Arial Black, sans-serif" font-weight="900" font-size="30" font-style="italic">DVD</text>
+    <ellipse cx="0" cy="17" rx="44" ry="8" fill="#fff" />
+    <ellipse cx="0" cy="17" rx="14" ry="2.8" fill="#ec4899" />
+  </g>
+</svg>

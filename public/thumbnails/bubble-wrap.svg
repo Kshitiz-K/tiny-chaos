@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <!-- Bubble Wrap Sheet 3x2 -->
+  <g stroke="#fff" stroke-width="4" stroke-opacity="0.75">
+    <circle cx="105" cy="96" r="38" fill="#bae6fd" fill-opacity="0.55" />
+    <circle cx="200" cy="96" r="38" fill="#bae6fd" fill-opacity="0.55" />
+    <circle cx="295" cy="96" r="38" fill="#bae6fd" fill-opacity="0.55" />
+    <circle cx="105" cy="204" r="38" fill="#bae6fd" fill-opacity="0.55" />
+    <circle cx="295" cy="204" r="38" fill="#bae6fd" fill-opacity="0.55" />
+  </g>
+  <!-- Glossy highlights -->
+  <ellipse cx="92" cy="80" rx="14" ry="7" transform="rotate(-30 92 80)" fill="#fff" fill-opacity="0.85" />
+  <ellipse cx="187" cy="80" rx="14" ry="7" transform="rotate(-30 187 80)" fill="#fff" fill-opacity="0.85" />
+  <ellipse cx="282" cy="80" rx="14" ry="7" transform="rotate(-30 282 80)" fill="#fff" fill-opacity="0.85" />
+  <ellipse cx="92" cy="188" rx="14" ry="7" transform="rotate(-30 92 188)" fill="#fff" fill-opacity="0.85" />
+  <ellipse cx="282" cy="188" rx="14" ry="7" transform="rotate(-30 282 188)" fill="#fff" fill-opacity="0.85" />
+  <!-- Popped middle-bottom bubble -->
+  <circle cx="200" cy="204" r="34" fill="#0284c7" fill-opacity="0.5" stroke="#fde047" stroke-width="4" stroke-dasharray="10 8" />
+  <path d="M172 178L158 164M228 178L242 164M200 160V142M170 230L156 244M230 230L244 244" stroke="#fde047" stroke-width="6" stroke-linecap="round" />
+</svg>

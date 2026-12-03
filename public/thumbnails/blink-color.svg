@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <circle cx="70" cy="60" r="45" fill="#fde047" fill-opacity="0.25" />
+  <circle cx="340" cy="245" r="55" fill="#fff" fill-opacity="0.18" />
+  <!-- Left open cartoon eye -->
+  <ellipse cx="145" cy="150" rx="46" ry="52" fill="#fff" stroke="#0f172a" stroke-width="6" />
+  <circle cx="152" cy="152" r="22" fill="#0f172a" />
+  <circle cx="160" cy="142" r="7" fill="#fff" />
+  <!-- Right winking/blinking eye -->
+  <ellipse cx="255" cy="150" rx="46" ry="52" fill="#fff" stroke="#0f172a" stroke-width="6" />
+  <path d="M220 152C232 168 278 168 290 152" stroke="#0f172a" stroke-width="8" stroke-linecap="round" />
+  <path d="M224 166L215 178M255 171V185M286 166L295 178" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+  <!-- Flash stars -->
+  <path d="M312 68L318 82L332 88L318 94L312 108L306 94L292 88L306 82L312 68Z" fill="#fde047" />
+  <path d="M84 214L88 224L98 228L88 232L84 242L80 232L70 228L80 224L84 214Z" fill="#fde047" />
+</svg>

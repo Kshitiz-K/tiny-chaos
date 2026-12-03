@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <circle cx="200" cy="150" r="98" fill="#fff" fill-opacity="0.16" />
+  <circle cx="200" cy="150" r="74" fill="#064e3b" stroke="#a7f3d0" stroke-width="6" />
+  <!-- Lightning bolt -->
+  <path d="M212 92L168 156H202L188 210L234 144H200L212 92Z" fill="#fde047" stroke="#fef08a" stroke-width="3" stroke-linejoin="round" />
+  <!-- Speed lines -->
+  <path d="M62 110H98M52 150H90M66 190H102M302 110H338M310 150H348M298 190H334" stroke="#a7f3d0" stroke-width="7" stroke-linecap="round" />
+</svg>

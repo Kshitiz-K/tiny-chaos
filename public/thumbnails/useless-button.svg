@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+    <linearGradient id="dome" x1="200" y1="75" x2="200" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff6b6b" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <!-- Radial comic stripes -->
+  <circle cx="200" cy="155" r="125" fill="#fff" fill-opacity="0.12" />
+  <!-- Metallic base -->
+  <ellipse cx="200" cy="206" rx="108" ry="34" fill="#1e293b" />
+  <ellipse cx="200" cy="196" rx="108" ry="30" fill="#475569" stroke="#0f172a" stroke-width="5" />
+  <!-- Big red dome -->
+  <path d="M118 188C118 118 148 84 200 84C252 84 282 118 282 188C282 204 245 212 200 212C155 212 118 204 118 188Z" fill="url(#dome)" stroke="#7f1d1d" stroke-width="5" />
+  <ellipse cx="172" cy="122" rx="28" ry="12" transform="rotate(-22 172 122)" fill="#fff" fill-opacity="0.4" />
+  <!-- Sparks -->
+  <path d="M96 96L74 82M112 68L102 44M288 68L298 44M304 96L326 82" stroke="#fde047" stroke-width="7" stroke-linecap="round" />
+</svg>

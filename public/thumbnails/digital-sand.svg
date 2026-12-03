@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#0f172a" />
+  <!-- Layered neon pixel sand hills -->
+  <path d="M0 245C70 198 130 220 200 175C270 220 330 204 400 240V300H0V245Z" fill="#f59e0b" />
+  <path d="M0 264C90 236 140 248 205 212C275 248 335 242 400 262V300H0V264Z" fill="#fbbf24" />
+  <path d="M0 280C120 260 270 272 400 278V300H0V280Z" fill="#06b6d4" />
+  <!-- Falling sand stream -->
+  <rect x="192" y="54" width="16" height="16" rx="2" fill="#fde047" />
+  <rect x="184" y="78" width="14" height="14" rx="2" fill="#fbbf24" />
+  <rect x="202" y="88" width="14" height="14" rx="2" fill="#f97316" />
+  <rect x="190" y="108" width="14" height="14" rx="2" fill="#fde047" />
+  <rect x="206" y="124" width="12" height="12" rx="2" fill="#38bdf8" />
+  <rect x="182" y="136" width="12" height="12" rx="2" fill="#f472b6" />
+  <rect x="196" y="150" width="14" height="14" rx="2" fill="#fbbf24" />
+  <!-- Emitter funnel -->
+  <path d="M168 28H232L214 54H186L168 28Z" fill="#e2e8f0" />
+</svg>

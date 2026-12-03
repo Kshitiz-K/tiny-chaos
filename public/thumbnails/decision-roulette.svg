@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <circle cx="200" cy="158" r="102" fill="#0f172a" />
+  <circle cx="200" cy="158" r="94" fill="#fff" />
+  <!-- 8 colorful slices -->
+  <path d="M200 158L200 66A92 92 0 0 1 265 93Z" fill="#ef4444" />
+  <path d="M200 158L265 93A92 92 0 0 1 292 158Z" fill="#f59e0b" />
+  <path d="M200 158L292 158A92 92 0 0 1 265 223Z" fill="#10b981" />
+  <path d="M200 158L265 223A92 92 0 0 1 200 250Z" fill="#06b6d4" />
+  <path d="M200 158L200 250A92 92 0 0 1 135 223Z" fill="#3b82f6" />
+  <path d="M200 158L135 223A92 92 0 0 1 108 158Z" fill="#8b5cf6" />
+  <path d="M200 158L108 158A92 92 0 0 1 135 93Z" fill="#ec4899" />
+  <path d="M200 158L135 93A92 92 0 0 1 200 66Z" fill="#84cc16" />
+  <circle cx="200" cy="158" r="22" fill="#fff" stroke="#0f172a" stroke-width="5" />
+  <circle cx="200" cy="158" r="8" fill="#0f172a" />
+  <!-- Top pointer -->
+  <path d="M182 34H218L200 74Z" fill="#fff" stroke="#0f172a" stroke-width="5" stroke-linejoin="round" />
+</svg>

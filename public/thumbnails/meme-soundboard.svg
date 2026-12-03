@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <!-- Soundboard chassis -->
+  <rect x="52" y="42" width="296" height="216" rx="26" fill="#0f172a" stroke="#1e293b" stroke-width="6" />
+  <!-- 6 colorful pads -->
+  <rect x="76" y="68" width="72" height="72" rx="14" fill="#ef4444" />
+  <rect x="164" y="68" width="72" height="72" rx="14" fill="#f59e0b" />
+  <rect x="252" y="68" width="72" height="72" rx="14" fill="#10b981" />
+  <rect x="76" y="158" width="72" height="72" rx="14" fill="#06b6d4" />
+  <rect x="164" y="158" width="72" height="72" rx="14" fill="#ec4899" />
+  <rect x="252" y="158" width="72" height="72" rx="14" fill="#a855f7" />
+  <!-- Highlights & speaker icon -->
+  <path d="M188 94L204 82V126L188 114H178V94H188Z" fill="#fff" />
+  <path d="M214 94C220 100 220 108 214 114" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <circle cx="112" cy="104" r="14" fill="#fff" fill-opacity="0.35" />
+  <circle cx="288" cy="194" r="14" fill="#fff" fill-opacity="0.35" />
+</svg>
